@@ -38,7 +38,7 @@ Restart kernel
 ```sudo systemctl disable your_service.service```
 
 ------------------------------------------------------------
-
+```
 # # Build dependencies for pyenv
 # sudo apt-get install -y make build-essential libssl-dev zlib1g-dev \
 # libbz2-dev libreadline-dev libsqlite3-dev wget curl llvm libncurses5-dev \
@@ -60,3 +60,4 @@ Restart kernel
 # pip3 install --upgrade pip
 # sudo pip3 install pandas==1.2.3
 # Make venv
+```
