@@ -27,3 +27,12 @@ Restart kernel
 
 ### Install second python
 `pyenv install 3.9.2`
+
+### Set as global python
+`pyenv global 3.9.2`
+
+### Managing serivces
+```sudo systemctl start your_service.service```
+```sudo systemctl stop your_service.service```
+```sudo systemctl enable your_service.service```
+```sudo systemctl disable your_service.service```
