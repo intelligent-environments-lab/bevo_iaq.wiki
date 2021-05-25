@@ -2,7 +2,7 @@ Welcome to the Wiki for the Indoor Air Quality (IAQ) focused Building EnVironmen
 
 ![bevo_iaq](https://github.com/intelligent-environments-lab/utx000/blob/master/images/utx000-diagrams/iaqbeacon-with_sensors.png)
 
-The BEVO IAQ is a 6"x6"x12" all-in-one, affordable indoor environment monitor. The device is powered and operated by a Raspberry Pi 3B+ single-board computer that is tethered to 8 different sensors and components:
+The BEVO IAQ is a 6"x6"x12" all-in-one, affordable indoor environment monitor. The device is powered and operated by a Raspberry Pi 3B+ single-board computer that is tethered to 9 different sensors and components:
 * Total Volatile Organic Compounds (TVOCs) sensor
 * Carbon Dioxide sensor
 * Carbon Monoxide sensor
