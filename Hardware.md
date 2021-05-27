@@ -57,10 +57,10 @@ To ensure that exact time is kept when the device is disconnected from WiFi, we 
 
 <img title="rtc" alt="rtc" height=200 src="https://github.com/intelligent-environments-lab/bevobeacon-RD/blob/main/hardware/sensors/images/pcf8523.jpeg">
 
-## OLED Display - 
+## OLED Display - SSD1306
 The last major component is the OLED display that cycles through the different measurements made by all of the sensors - we use the SSD1306. The module with the labeled connections is shown below. From left to right (based on the image), those connections are GND, VCC, SCL, and SDA. 
 
-<img title="OLED" alt="OLED" height=200 src="https://github.com/intelligent-environments-lab/bevobeacon-RD/blob/main/hardware/sensors/images/oled.jpeg">
+<img title="OLED" alt="OLED" height=200 src="https://github.com/intelligent-environments-lab/bevobeacon-RD/blob/main/hardware/sensors/images/ssd1306.jpeg">
 
 # Printed Circuit Board
 A printed circuit board (PCB), shown below, was developed for this project. The PCB design does *not* allow for any direct connections to the board via headers except for the the RTC PCF8523 - the other sensors must be connected with wires.
