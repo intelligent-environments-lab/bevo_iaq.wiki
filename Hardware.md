@@ -10,9 +10,25 @@ The OS can be found on Raspberry Pi's website [here](https://www.raspberrypi.org
 # Sensors
 The current version of the BEVO Beacon employs 5 different Indoor Air quality (IAQ) sensors, one light sensor, a real-time clock, and an OLED display. The details of each of these sensors in addition to instructions on how to connect them are given below.
 
-## Carbon Dioxide
-The carbon dioxide (CO2) sensor that we use on the BEVO Beacon is the [Sensirion SCD30]() sensor that has now been deprecated in favor of a newer model. 
+## Carbon Dioxide - SCD30
+The carbon dioxide (CO2) sensor that we use on the BEVO Beacon is the [Sensirion SCD30](https://www.sensirion.com/en/environmental-sensors/carbon-dioxide-sensors/carbon-dioxide-sensors-scd30/) sensor that has now been deprecated in favor of a newer model.
 
+<img title="scd30" alt="scd30" width=400 src="https://github.com/intelligent-environments-lab/bevobeacon-RD/blob/main/hardware/sensors/images/scd30.jpeg">
+
+The pinout for the sensor is shown below. We use the the first four pins (VDD, GND, SCL, SDA) and the last pin (SEL) to wire the sensor to the PCB. If connected properly, the RPI should detect I2C address **61**. 
+
+<img title="scd30_pinout" alt="scd30_pinout" width=400 src="https://github.com/intelligent-environments-lab/bevobeacon-RD/blob/main/hardware/sensors/images/scd30_pinout.png">
+
+## Particulate Matter - SPS30 
+The sensor we use to detect different sizes of Particulate Matter (PM) is the [Sensirion SPS30](https://www.sensirion.com/en/environmental-sensors/particulate-matter-sensors-pm25/). 
+
+<img title="sps30" alt="sps30" width=400 src="https://github.com/intelligent-environments-lab/bevobeacon-RD/blob/main/hardware/sensors/images/sps30.jpeg">
+
+The SPS30 does not come with normal pins, but rather requires a [connection](https://www.amazon.com/dp/B0738CWZPF/?coliid=I10LYEF8REQY88&colid=35KWPX6NA5OOB&psc=0&ref_=lv_cv_lig_dp_it) where the other end is directly soldered to the PCB.
+
+<img title="sps30_pinout" alt="sps30_pinout" width=400 src="https://github.com/intelligent-environments-lab/bevobeacon-RD/blob/main/hardware/sensors/images/sps30_pinout.png">
+
+## Total Volatile Organic Compounds - TVOCs
 
 
 ## Sensor Hardware Connection
@@ -48,15 +64,7 @@ Two 4.7 k-Ohm resistors are connected at the top and bottom as pull-up resistors
 The SVM30 and SPS30 are connected through the use of [5-pin female single connectors](https://images-na.ssl-images-amazon.com/images/I/41WAqkLeBJL._SL500_AC_SS350_.jpg) and [4-pin female single connectors](https://images-na.ssl-images-amazon.com/images/I/411g-Ag85ML._SL500_AC_SS350_.jpg), respectively.
 
 For the remaining sensors, wires are cut, crimped, and plugged in with the following specifications:
-1. **SCD30**
- - Wires: blue, black, red, yellow, and green wires each cut to a length of 3 inches
- - Female to Female connections:
-  - PCB Connection: 5x1 blue, black, red, yellow, green
-  - Sensor Connection: 4x1 red, black, green, yellow; 1x1 blue
- - i2c Address: 61
- - Layout:
- 
- ![pcb-scd30](https://github.com/intelligent-environments-lab/bevo_iaq/blob/master/Setup/Images/PCB%20-%20SCD30.png)
+
  
  2. **SVM30**
  *Note: Connectors are provided - wires do not need to be crimped*
