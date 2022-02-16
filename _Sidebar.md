@@ -1,6 +1,6 @@
 ## Hardware
 
-[### Sensors](https://github.com/intelligent-environments-lab/bevo_iaq/wiki/Sensors)
+### [Sensors](https://github.com/intelligent-environments-lab/bevo_iaq/wiki/Sensors)
 
 [Components]()
 
