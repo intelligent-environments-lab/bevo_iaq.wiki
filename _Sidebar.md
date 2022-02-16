@@ -2,28 +2,28 @@
 
 ### [Sensors](https://github.com/intelligent-environments-lab/bevo_iaq/wiki/Sensors)
 
-[Components]()
+### [Components]()
 
-### Software
+## Software
 
-[Measuring IAQ]()
+### [Measuring IAQ]()
 
-[Downloading Data]()
+### [Downloading Data]()
 
-### Calibration
+## Calibration
 
-[CO2]()
+### [CO2]()
 
-[PM2.5]()
+### [PM2.5]()
 
-[TVOC]()
+### [TVOC]()
 
-[CO]()
+### [CO]()
 
-[T/RH]()
+### [T/RH]()
 
-### Acknowledgements
+## Acknowledgements
 
-[Intelligent Environments Lab](https://github.com/intelligent-environments-lab/bevo_iaq/wiki/Contributors-from-the-IELab)
+### [Intelligent Environments Lab](https://github.com/intelligent-environments-lab/bevo_iaq/wiki/Contributors-from-the-IELab)
 
-[WCWH]()
+### [WCWH]()
