@@ -1,0 +1,1 @@
+We calibrated the Temperature (T) and Relative Humidity (RH) sensors by comparing there readings to a reference monitor in an incubator that was retrofitted with a cooling unit which provided a wider span of T/RH to calibrate over. 
