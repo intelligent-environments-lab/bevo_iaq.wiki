@@ -4,6 +4,8 @@
 
 ### [Components]()
 
+### [Housing](https://github.com/intelligent-environments-lab/bevo_iaq/wiki/Housing)
+
 ## Software
 
 ### [Measuring IAQ]()
