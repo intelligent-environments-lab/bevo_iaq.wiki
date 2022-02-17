@@ -1,0 +1,1 @@
+Like with CO2, we calibrate the Particulate Matter (PM) sensors in two environments: a controlled, laboratory setting and in a mock home environment. 
