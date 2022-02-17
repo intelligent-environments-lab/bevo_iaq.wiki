@@ -1,0 +1,1 @@
+We conduct calibration efforts in two different types of environments to assess the CO2 sensors onboard the BEVO Beacon: a controlled, laboratory environment and mock home environment.
