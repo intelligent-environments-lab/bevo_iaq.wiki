@@ -1,0 +1,1 @@
+The Total Volatile Organic Compound (TVOC) sensors required a more simplistic approach to calibrate because of their varied sensitivity to different compounds. Rather than calibrate these sensors by comparing to a reference or through the use of a gas standard, we instead calibrated the sensors to each other to ensure they were reporting similar values. 
