@@ -8,7 +8,7 @@
 
 ## Software
 
-### [Measuring IAQ]()
+### [Measuring IAQ](https://github.com/intelligent-environments-lab/bevo_iaq/wiki/Measuring-Indoor-Air-Quality)
 
 ### [Downloading Data](https://github.com/intelligent-environments-lab/bevo_iaq/wiki/Downloading-Data)
 
