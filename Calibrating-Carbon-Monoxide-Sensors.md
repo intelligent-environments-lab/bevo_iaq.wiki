@@ -1,0 +1,1 @@
+Since we lacked a reference monitor for Carbon Monoxide (CO) and generating CO is a dangerous procedure, we opted to conduct a step-calibration through the use of a 5L chamber and gas standard which we diluted with Zero Air Gas (ZAG). 
