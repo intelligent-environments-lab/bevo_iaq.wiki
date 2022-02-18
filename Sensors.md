@@ -1,12 +1,5 @@
 The following sections detail how to setup the different components of the BEVO Beacon IAQ. Each section should be completed in the order written. 
 
-# Raspberry Pi 3|B+
-This section highlights the single board computer that runs the BEVO Beacon device. The RPi 3|B+ has built-in WiFi capabilities meaning you can immediately connect your RPi to the internet. 
-
-<img title="rpi3b" alt="rpi3b" width=400 src="https://www.raspberrypi.org/app/uploads/2018/03/770A5842-1612x1080.jpg">
-
-The OS can be found on Raspberry Pi's website [here](https://www.raspberrypi.org/downloads/raspbian/). There are multiple options, but Raspbian Buster Lite utilizes a no-nonsense, command line interface. 
-
 # Sensors
 The current version of the BEVO Beacon employs 5 different Indoor Air quality (IAQ) sensors, one light sensor, a real-time clock, and an OLED display. The details of each of these sensors in addition to instructions on how to connect them are given below.
 
@@ -51,32 +44,3 @@ To measure light, we use the [TSL2591](https://www.adafruit.com/product/1980) se
 <img title="tsl" alt="tsl" height=200 align="left" src="https://github.com/intelligent-environments-lab/bevobeacon-RD/blob/main/hardware/sensors/images/tsl2591.jpeg">
 
 <img title="tsl_pinout" alt="tsl_pinout" height=200 src="https://github.com/intelligent-environments-lab/bevobeacon-RD/blob/main/hardware/sensors/images/tsl2591_pinout.png">
-
-## Real-Time Clock - PCF8523
-To ensure that exact time is kept when the device is disconnected from WiFi, we include a Real-Time Clock (RTC) developed by Adafruit - the [PCF8523](https://learn.adafruit.com/adafruit-pcf8523-real-time-clock). The sensor is shown below with clearly labeled connections. We do not use the square-wave (SQW) pin, but connect the remaining four. 
-
-<img title="rtc" alt="rtc" height=200 src="https://github.com/intelligent-environments-lab/bevobeacon-RD/blob/main/hardware/sensors/images/pcf8523.jpeg">
-
-## OLED Display - SSD1306
-The last major component is the OLED display that cycles through the different measurements made by all of the sensors - we use the SSD1306. The module with the labeled connections is shown below. From left to right (based on the image), those connections are GND, VCC, SCL, and SDA. 
-
-<img title="OLED" alt="OLED" height=200 src="https://github.com/intelligent-environments-lab/bevobeacon-RD/blob/main/hardware/sensors/images/ssd1306.jpeg">
-
-# Printed Circuit Board
-A printed circuit board (PCB), shown below, was developed for this project. The PCB design does *not* allow for any direct connections to the board via headers except for the the RTC PCF8523 - the other sensors must be connected with wires.
-
-<img title="pub" alt="pub" width=100 align="left" src="https://github.com/intelligent-environments-lab/bevobeacon-RD/blob/main/hardware/pcbs/bevo_iaq.png">
-
-From left to right, the connections on the PCB are:
-
-Ground (GND1) - Black
-
-GND2 - Black
-
-VDC - Red
-
-Serial Data (SDA)- Yellow
-
-Serial Clock (SCL) - Green
-
-Connections for two 4.7 k-Ohm resistors are given at the top and below the RTC connection for the pull-up resistors for the SDA and SCL.
