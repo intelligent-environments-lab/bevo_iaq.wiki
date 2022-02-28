@@ -2,7 +2,7 @@
 
 ### [Sensors](https://github.com/intelligent-environments-lab/bevo_iaq/wiki/Sensors)
 
-### [Components]()
+### [Components](https://github.com/intelligent-environments-lab/bevo_iaq/wiki/Components)
 
 ### [Housing](https://github.com/intelligent-environments-lab/bevo_iaq/wiki/Housing)
 
