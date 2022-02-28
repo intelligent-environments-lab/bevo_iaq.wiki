@@ -1,5 +1,7 @@
 This page outlines the components of the BEVO Beacon that are _not_ the sensors. For information regarding the sensors, check out the [Sensors](https://github.com/intelligent-environments-lab/bevo_iaq/wiki/Sensors/) page. 
 
+![beacon_open](https://github.com/intelligent-environments-lab/bevobeacon-RD/blob/main/images/bevo_open_connections.png)
+
 # Raspberry Pi 3|B+
 The puppeteer pulling the string on the BEVO Beacon: a single board computer that powers and communicates with the other components. The RPi 3|B+ was originally chosen because it comes with built-in WiFi capabilities, Bluetooth, inter-integrated communication protocol, and 4 USB-A ports. 
 
