@@ -1,6 +1,6 @@
 ## Using the BEVO Beacon
 
-#### [Operation]()
+#### [Operation](https://github.com/intelligent-environments-lab/bevo_iaq/wiki/Operating-the-BEVO-Beacon)
 
 #### [Understanding the Data](https://github.com/intelligent-environments-lab/bevo_iaq/wiki/Understanding-the-Data)
 
