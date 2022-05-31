@@ -12,6 +12,9 @@ Configured cloud-based storage to Amazon Web Services
 ## Calvin Lin
 Software configuration to reliably read from each of the environmental sensors
 
+## Tung To
+RPi software development and initial configuration of some environmental sensors 
+
 ## Lauren Chen
 Design of the wooden housing
 
