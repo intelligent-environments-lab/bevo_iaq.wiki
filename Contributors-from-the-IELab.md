@@ -16,7 +16,10 @@ Software configuration to reliably read from each of the environmental sensors
 RPi software development and initial configuration of some environmental sensors 
 
 ## Lauren Chen
-Design of the wooden housing
+Design and cutting of the wooden housing
+
+## Angelina Ibarra
+Design of the latest PCB
 
 ## Dr. Zoltan Nagy
 Head of operations at the Intelligent Environments Lab
