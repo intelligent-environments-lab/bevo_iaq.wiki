@@ -38,6 +38,6 @@
 
 #### [Intelligent Environments Lab](https://github.com/intelligent-environments-lab/bevo_iaq/wiki/Contributors-from-the-IELab)
 
-#### [WCWH]()
+#### [WCWH](https://github.com/intelligent-environments-lab/bevo_iaq/wiki/Contributors-from-Whole-Communities,-Whole-Health)
 
 #### [UT CAEE BEE]()
