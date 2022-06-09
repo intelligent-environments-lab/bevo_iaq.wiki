@@ -32,6 +32,3 @@ Design of the latest PCB
 
 ## Dr. Zoltan Nagy
 Head of operations at the Intelligent Environments Lab
-
-## Whole Communities, Whole Health 
-Funding of the project
